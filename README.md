@@ -1,87 +1,115 @@
 <div align="center">
-  <img src="./assets/john-hero.svg" width="100%" alt="John — student developer and game creator from Phichit, Thailand. Code. Create. Play." />
 
-  <h1>Hey, I'm John.</h1>
-  <h3>High school student. Code enthusiast. Game creator.</h3>
-
-  <p>
-    Based in <strong>Phichit, Thailand</strong>.<br />
-    I love writing code and turning ideas into games.
-  </p>
-
-  <p><strong>PYTHON &nbsp; / &nbsp; LUAU &nbsp; / &nbsp; JAVASCRIPT &nbsp; / &nbsp; HTML &nbsp; / &nbsp; CSS</strong></p>
-
-  <a href="#player-profile">About me</a> &nbsp; · &nbsp;
-  <a href="#developer-loadout">My stack</a> &nbsp; · &nbsp;
-  <a href="#the-build-zone">What I love building</a>
-</div>
+<img src="./assets/john-hero.svg" width="100%" alt="John — Student developer and game creator from Phichit, Thailand. Python, Luau, JavaScript, HTML, CSS." />
 
 <br />
 
-## Player profile
+<p>
+  <a href="https://www.python.org/" target="_blank"><img src="./assets/badge-python.svg" alt="Python" /></a>&nbsp;
+  <a href="https://luau.org/" target="_blank"><img src="./assets/badge-luau.svg" alt="Luau" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank"><img src="./assets/badge-javascript.svg" alt="JavaScript" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank"><img src="./assets/badge-html.svg" alt="HTML5" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank"><img src="./assets/badge-css.svg" alt="CSS3" /></a>
+</p>
+
+<p>
+  <a href="#player-profile">ABOUT ME</a> &nbsp;·&nbsp;
+  <a href="#developer-loadout">LOADOUT</a> &nbsp;·&nbsp;
+  <a href="#featured-workshop">PROJECTS</a> &nbsp;·&nbsp;
+  <a href="#github-telemetry">STATS</a> &nbsp;·&nbsp;
+  <a href="#next-level">QUESTS</a>
+</p>
+
+</div>
+
+<a id="player-profile"></a>
+<img src="./assets/sec-profile.svg" width="100%" alt="01 — Player profile" />
+
+I'm **John** — a high school student from **Phichit, Thailand**. I love writing code and building games, and I enjoy turning ideas in my head into things people can actually run, play, and use.
+
+> เป็นเด็กมัธยมจากจังหวัดพิจิตร ประเทศไทย ที่ชอบเขียนโค้ดและสร้างเกม — ชอบเปลี่ยนไอเดียในหัวให้กลายเป็นเกมและโปรเจกต์ที่เล่นได้จริง ใช้งานได้จริง
 
 ```python
-class John:
-    name = "John"
-    role = "High school student"
-    hometown = "Phichit, Thailand"
-
+class PlayerProfile:
+    username  = "Makuro321"
+    name      = "John"
+    origin    = "Phichit, Thailand"
+    role      = "High school student"
+    focus     = ["Game development", "Writing code", "Web creation"]
     languages = ["Python", "Luau", "JavaScript", "HTML", "CSS"]
-    interests = ["Writing code", "Creating games"]
 
-    def introduce(self):
-        return "A student with a love for code and game development."
+    def current_status(self) -> str:
+        return "Learning something new and building the next project."
 ```
 
-I'm a high school student from Thailand who loves **coding** and **creating games**. I enjoy the space where logic meets creativity: writing the code behind an idea and giving people something they can interact with.
-
-I work with **Python, Luau, JavaScript, HTML, and CSS**. There is always more to learn, and that's part of what makes building things exciting.
-
-> เป็นเด็กมัธยมจากจังหวัดพิจิตร ประเทศไทย ที่ชอบเขียนโค้ดและสร้างเกม — อยากเปลี่ยนไอเดียในหัวให้กลายเป็นสิ่งที่เล่นและใช้งานได้จริง
-
-<br />
-
-## Developer loadout
-
 <div align="center">
-  <img src="./assets/john-stack.svg" width="900" alt="John's developer loadout: Python, Luau, JavaScript, HTML, CSS, and an interest in game development." />
+  <code>ORIGIN · PHICHIT, THAILAND</code> &nbsp; <code>CLASS · STUDENT DEV</code> &nbsp; <code>SPECIALTY · GAMES &amp; CODE</code>
 </div>
 
-| Language | Its place in my toolkit |
-| :--- | :--- |
-| **Python** | General-purpose programming, scripts, and experimenting with ideas. |
-| **Luau** | Scripting for games and interactive gameplay. |
-| **JavaScript** | Bringing interaction and behavior to the web. |
-| **HTML** | Giving web pages their structure and meaning. |
-| **CSS** | Turning that structure into a visual experience. |
+<br />
+
+<a id="developer-loadout"></a>
+<img src="./assets/sec-loadout.svg" width="100%" alt="02 — Developer loadout" />
+
+<img src="./assets/john-stack.svg" width="100%" alt="John's developer loadout: Python, Luau, JavaScript, HTML, CSS and developer tools." />
+
+<div align="center">
+  <sub><strong>Python</strong> for scripts &amp; logic &nbsp;·&nbsp; <strong>Luau</strong> for Roblox gameplay &nbsp;·&nbsp; <strong>JavaScript + HTML + CSS</strong> for the web</sub>
+</div>
 
 <br />
 
-## The build zone
+<a id="featured-workshop"></a>
+<img src="./assets/sec-workshop.svg" width="100%" alt="03 — Featured workshop" />
 
-### Games with something to play
+<div align="center">
+  <a href="https://github.com/Makuro321/Sdl-bot"><img src="./assets/project-1.svg" width="49.4%" alt="Sdl-bot — Python repository" /></a>
+  <a href="https://github.com/Makuro321/Makuro-HubV1.00"><img src="./assets/project-2.svg" width="49.4%" alt="Makuro-HubV1.00 — Roblox script repository" /></a>
+  <br />
+  <a href="https://github.com/Makuro321/Makuro321-github.io"><img src="./assets/project-3.svg" width="49.4%" alt="Makuro321-github.io — web repository" /></a>
+  <a href="https://github.com/Makuro321/Makuro-Hub"><img src="./assets/project-4.svg" width="49.4%" alt="Makuro-Hub — Roblox script repository" /></a>
 
-Game development is where code and creativity meet. I'm interested in the logic behind gameplay, interactive systems, and the details that turn an idea into a playable experience.
+  <br /><br />
 
-### Websites with something to feel
+  <a href="https://github.com/Makuro321?tab=repositories"><strong>Explore all repositories →</strong></a>
+</div>
 
-HTML, CSS, and JavaScript let me explore another side of creating: combining structure, visuals, and interaction in the browser.
+<br />
 
-### Code with something to solve
+<a id="github-telemetry"></a>
+<img src="./assets/sec-stats.svg" width="100%" alt="04 — GitHub telemetry" />
 
-Python gives me room to experiment, practice programming, and explore how a few lines of code can turn a problem into a solution.
+<div align="center">
+  <img src="./assets/stats-card.svg" width="49.4%" alt="John's GitHub statistics — repos, commits, contributions, pull requests" />
+  <img src="./assets/languages-card.svg" width="49.4%" alt="Programming languages in John's public repositories" />
+
+  <br /><br />
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img src="./assets/snake-dark.svg" width="100%" alt="Contribution snake animation eating John's GitHub contribution calendar" />
+  </picture>
+
+  <br /><br />
+
+  <img src="https://komarev.com/ghpvc/?username=Makuro321&label=PROFILE+VIEWS&style=flat-square&color=2CB896&labelColor=0B1726" alt="Profile views" />
+</div>
+
+<sub>Cards, language breakdown, and contribution snake are generated from public GitHub data and refreshed automatically every day with GitHub Actions.</sub>
 
 <br />
 
-## The next level
+<a id="next-level"></a>
+<img src="./assets/sec-next.svg" width="100%" alt="05 — Next level quests" />
 
-- Keep developing my skills in the languages I already use.
-- Explore more ways to turn ideas into games and web experiences.
-- Build, learn from the results, and make the next version better.
+### Current quest log
 
-> **Not waiting to know everything before creating something.**
-
-<br />
+- [x] Create a home base on GitHub for my projects
+- [ ] Ship more Python projects and scripts
+- [ ] Build a complete game experience with Luau and Roblox Studio
+- [ ] Create polished websites with HTML, CSS, and JavaScript
+- [ ] Keep learning new tools and leveling up consistently
 
 <details>
   <summary><strong>Open the player card</strong></summary>
@@ -89,22 +117,27 @@ Python gives me room to experiment, practice programming, and explore how a few 
 <br />
 
 ```text
-PLAYER       John
-CLASS        Student developer / Game creator
-ORIGIN       Phichit, Thailand
-LOADOUT      Python · Luau · JavaScript · HTML · CSS
-INTERESTS    Writing code / Creating games
-NEXT LEVEL   Keep learning. Keep building.
+╔══════════════════════════════════════════════════════════════╗
+║  PLAYER CARD // JOHN                                         ║
+╠══════════════════════════════════════════════════════════════╣
+║  ALIAS      Makuro321                                        ║
+║  NAME       John                                             ║
+║  ORIGIN     Phichit, Thailand (UTC+7)                        ║
+║  ROLE       High school student · Developer · Game creator   ║
+║  LOADOUT    Python · Luau · JavaScript · HTML · CSS          ║
+║  PASSIVE    Turns curiosity into code and code into projects ║
+║  STATUS     ONLINE — next build in progress...               ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
-Being a student isn't the end of the story. It's the beginning of the build.
+Being a student isn't the end of the story. It's where the build begins.
 
 </details>
 
 <br />
 
+<img src="./assets/john-footer.svg" width="100%" alt="Small ideas. Playable worlds. Keep learning. Keep building. John, Phichit, Thailand." />
+
 <div align="center">
-  <img src="./assets/john-footer.svg" width="100%" alt="Small ideas. Playable worlds. Keep learning. Keep building. John, Phichit, Thailand." />
-  <br /><br />
-  <sub>Thanks for stopping by. See you in the next build.</sub>
+  <sub>Thanks for visiting — have a great day and keep building something awesome.</sub>
 </div>

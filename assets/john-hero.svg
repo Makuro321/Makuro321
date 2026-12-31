@@ -1,96 +1,193 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">John — Code. Create. Play.</title>
-  <desc id="desc">A midnight-blue developer banner with mint typography, a game-world illustration, and a terminal. John is a high school student and game creator from Phichit, Thailand.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">John — Student developer and game creator</title>
+  <desc id="desc">Animated midnight-neon banner for John, a high school student developer and game creator from Phichit, Thailand, working with Python, Luau, JavaScript, HTML, and CSS.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="460" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#111D30"/>
-      <stop offset="0.56" stop-color="#080F1D"/>
-      <stop offset="1" stop-color="#132536"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E1D31"/>
+      <stop offset="0.55" stop-color="#081321"/>
+      <stop offset="1" stop-color="#0E2834"/>
     </linearGradient>
-    <linearGradient id="accent" x1="76" y1="110" x2="540" y2="312" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F4FFF9"/>
-      <stop offset="1" stop-color="#63F3CB"/>
+    <radialGradient id="nebulaMint" cx="0.85" cy="0.35" r="0.5">
+      <stop stop-color="#2CE8B8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2CE8B8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaBlue" cx="0.15" cy="0.95" r="0.5">
+      <stop stop-color="#4B9EFF" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#4B9EFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sceneBg" cx="0.5" cy="0.45" r="0.65">
+      <stop stop-color="#163A52"/>
+      <stop offset="1" stop-color="#0A1726"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="58" y1="110" x2="590" y2="255" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.65" stop-color="#D7FFF2"/>
+      <stop offset="1" stop-color="#6FF7D0"/>
     </linearGradient>
-    <linearGradient id="top" x1="900" y1="170" x2="1130" y2="280" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#67F6D0"/>
-      <stop offset="1" stop-color="#239C8B"/>
+    <linearGradient id="platTop" x1="900" y1="170" x2="1100" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#62F4CE"/>
+      <stop offset="1" stop-color="#279D8B"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" stroke="#8AB3C7" stroke-opacity="0.065"/>
+    <linearGradient id="xpBar" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#5FF5C8"/>
+      <stop offset="1" stop-color="#5CC8FF"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8EC4DC" fill-opacity="0.11"/>
     </pattern>
-    <clipPath id="frame"><rect width="1280" height="460" rx="24"/></clipPath>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="smallGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="520" rx="22"/></clipPath>
+    <clipPath id="viewportClip"><rect x="784" y="104" width="420" height="272" rx="10"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1280" height="460" fill="url(#background)"/>
-    <rect width="1280" height="460" fill="url(#grid)"/>
-    <path d="M724 -60L543 490M766 -60L585 490" stroke="#6CF5D1" stroke-opacity="0.08"/>
-    <circle cx="1161" cy="116" r="225" stroke="#61EAC6" stroke-opacity="0.07"/>
-    <circle cx="1161" cy="116" r="180" stroke="#61EAC6" stroke-opacity="0.06"/>
-    <rect x="1" y="1" width="1278" height="458" rx="23" stroke="#2D4054"/>
-    <path d="M1 85V25C1 11.7 11.7 1 25 1H110" stroke="#6EF5D1" stroke-width="2"/>
-    <path d="M1170 459H1255C1268.3 459 1279 448.3 1279 435V375" stroke="#6EF5D1" stroke-width="2"/>
+    <rect width="1280" height="520" fill="url(#bg)"/>
+    <rect width="1280" height="520" fill="url(#nebulaMint)"/>
+    <rect width="1280" height="520" fill="url(#nebulaBlue)"/>
+    <rect width="1280" height="520" fill="url(#dots)"/>
 
-    <g font-family="Consolas, 'Liberation Mono', monospace">
-      <rect x="64" y="49" width="177" height="32" rx="16" fill="#102E2B" stroke="#285449"/>
-      <circle cx="82" cy="65" r="4" fill="#6EF5D1"/>
-      <text x="96" y="70" font-size="13" letter-spacing="1.6" fill="#9CF9DB">PLAYER / JOHN</text>
-      <text x="64" y="117" font-size="15" letter-spacing="3" fill="#8BA4B8">STUDENT DEV. GAME CREATOR.</text>
+    <!-- Perspective floor grid -->
+    <g stroke="#5FF5C8" stroke-opacity="0.07" stroke-width="1">
+      <path d="M640 365L0 520M700 365L240 520M760 365L480 520M820 365L720 520M880 365L960 520M940 365L1200 520M1000 365L1440 520"/>
+      <path d="M520 392H1160M400 420H1260M240 452H1320M60 490H1360"/>
     </g>
 
-    <text x="55" y="259" font-family="Impact, 'Arial Black', sans-serif" font-size="155" letter-spacing="5" fill="url(#accent)">JOHN</text>
-    <text x="64" y="311" font-family="Consolas, 'Liberation Mono', monospace" font-size="27" font-weight="700" letter-spacing="4" fill="#F5FAFF">CODE. CREATE. PLAY.</text>
-    <text x="64" y="345" font-family="Verdana, sans-serif" font-size="17" fill="#93A9BD">Turning ideas into something you can play.</text>
+    <rect x="1" y="1" width="1278" height="518" rx="21" stroke="#2C465C"/>
+    <path d="M1 90V23C1 10.8 10.8 1 23 1H128" stroke="#6FF7D6" stroke-width="2.5"/>
+    <path d="M1152 519H1257C1269.2 519 1279 509.2 1279 497V430" stroke="#6FF7D6" stroke-width="2.5"/>
 
-    <g transform="translate(762 54)">
-      <rect x="8" y="12" width="448" height="294" rx="15" fill="#000A13" fill-opacity="0.35"/>
-      <rect width="448" height="294" rx="15" fill="#0D1929" stroke="#32475A"/>
-      <path d="M0 41H448" stroke="#2C3B4D"/>
-      <circle cx="22" cy="21" r="5" fill="#F38B8B"/>
-      <circle cx="40" cy="21" r="5" fill="#F5C777"/>
-      <circle cx="58" cy="21" r="5" fill="#6ED7B3"/>
-      <text x="83" y="26" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2" fill="#98ABBF">world.preview</text>
-      <rect x="359" y="12" width="67" height="19" rx="4" fill="#153930"/>
-      <text x="371" y="25" font-family="Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.2" fill="#89F0C9">CREATE</text>
-      <path d="M38 243L224 150L410 243M62 255L248 162M87 268L273 175M112 281L298 187M136 293L322 199M385 255L199 162M360 268L174 175M335 281L149 187M311 293L125 199" stroke="#4F7791" stroke-opacity="0.15"/>
+    <!-- Left column -->
+    <g>
+      <rect x="64" y="48" width="246" height="34" rx="17" fill="#102E2B" stroke="#2B6B5A"/>
+      <circle cx="85" cy="65" r="4.5" fill="#6FF7D0" filter="url(#smallGlow)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="101" y="70" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.5" fill="#9CF9DB">PLAYER ONE · ONLINE</text>
 
-      <path d="M88 207L227 137L366 207L227 277Z" fill="#000B16"/>
-      <path d="M94 181L227 114L360 181L227 248Z" fill="url(#top)"/>
-      <path d="M94 181L227 248V267L94 200Z" fill="#194F56"/>
-      <path d="M227 248L360 181V200L227 267Z" fill="#103941"/>
-      <path d="M94 181L227 248L360 181" stroke="#85FFE0" stroke-width="2"/>
-      <path d="M128 164L261 230M161 147L294 214M194 131L327 197M127 198L261 131M161 215L294 148M194 231L327 164" stroke="#B7FFE3" stroke-opacity="0.2"/>
+      <text x="57" y="250" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="900" letter-spacing="6" fill="#5FF5C8" opacity="0.18" filter="url(#softGlow)">JOHN</text>
+      <text x="57" y="250" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="900" letter-spacing="6" fill="url(#titleGrad)">JOHN</text>
 
-      <path d="M156 129L188 113L220 129L188 145Z" fill="#B5C3FF"/>
-      <path d="M156 129L188 145V193L156 177Z" fill="#626BBD"/>
-      <path d="M188 145L220 129V177L188 193Z" fill="#41478D"/>
-      <path d="M156 129L188 145L220 129" stroke="#D8DDFF"/>
-      <path d="M248 161L275 147L302 161L275 175Z" fill="#FFD789"/>
-      <path d="M248 161L275 175V203L248 189Z" fill="#D3944F"/>
-      <path d="M275 175L302 161V189L275 203Z" fill="#98643E"/>
+      <text x="66" y="300" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="17.5" font-weight="700" letter-spacing="2.2" fill="#7AF7D7">STUDENT DEVELOPER × GAME CREATOR</text>
 
-      <path d="M266 94L284 85L302 94L284 103Z" fill="#88FFE1"/>
-      <path d="M266 94L284 103V121L266 112Z" fill="#2B9D87"/>
-      <path d="M284 103L302 94V112L284 121Z" fill="#177365"/>
-      <path d="M284 129V141" stroke="#7FF1CD" stroke-dasharray="3 4"/>
-      <path d="M119 108H133M126 101V115" stroke="#96ACFF" stroke-width="2"/>
-      <path d="M349 110H359M354 105V115" stroke="#FFC977" stroke-width="2"/>
-      <circle cx="326" cy="75" r="2.5" fill="#7BF5D1"/>
-      <circle cx="110" cy="228" r="2.5" fill="#9FAFFF"/>
-      <text x="23" y="276" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#829AAF">IDEA → CODE → PLAY</text>
+      <rect x="64" y="328" width="650" height="54" rx="11" fill="#091524" fill-opacity="0.88" stroke="#294B5F"/>
+      <text x="83" y="362" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="19" font-weight="700" fill="#6FF7D0">&gt;</text>
+      <text x="114" y="363" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="17.5" fill="#DDFBF2" opacity="0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.29;0.33;0.96;1" dur="12s" repeatCount="indefinite"/>Turning ideas into playable worlds...</text><text x="114" y="363" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="17.5" fill="#DDFBF2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.29;0.33;0.62;0.66;1" dur="12s" repeatCount="indefinite"/>Python · Luau · JavaScript · HTML · CSS</text><text x="114" y="363" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="17.5" fill="#DDFBF2" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.62;0.66;0.96;1" dur="12s" repeatCount="indefinite"/>Code by day. Build worlds by night.</text>
+      <rect x="512" y="348" width="9" height="20" fill="#6FF7D0">
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Info chips -->
+      <g font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.1">
+        <rect x="64" y="410" width="236" height="40" rx="9" fill="#0F2133" stroke="#28445B"/>
+        <path d="M88 420C83 420 79.5 423.8 79.5 428.2C79.5 433.5 88 441 88 441C88 441 96.5 433.5 96.5 428.2C96.5 423.8 93 420 88 420ZM88 431C85.8 431 84 429.2 84 427C84 424.8 85.8 423 88 423C90.2 423 92 424.8 92 427C92 429.2 90.2 431 88 431Z" fill="#6FF7D0"/>
+        <text x="105" y="435" fill="#C2D9E7">PHICHIT, THAILAND</text>
+
+        <rect x="314" y="410" width="250" height="40" rx="9" fill="#0F2133" stroke="#28445B"/>
+        <path d="M329 426L339 420.5L349 426L339 431.5Z" stroke="#6FF7D0" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M332 428.5V434C332 436 346 436 346 434V428.5M349 426V433" stroke="#6FF7D0" stroke-width="1.6" stroke-linecap="round"/>
+        <text x="357" y="435" fill="#C2D9E7">HIGH SCHOOL STUDENT</text>
+
+        <rect x="578" y="410" width="136" height="40" rx="9" fill="#0F2133" stroke="#28445B"/>
+        <circle cx="599" cy="430" r="8" stroke="#6FF7D0" stroke-width="1.7"/>
+        <path d="M599 425.5V430L602.5 432" stroke="#6FF7D0" stroke-width="1.6" stroke-linecap="round"/>
+        <text x="614" y="435" fill="#C2D9E7">UTC+07</text>
+      </g>
     </g>
 
-    <g transform="translate(802 324)" font-family="Consolas, 'Liberation Mono', monospace">
-      <rect width="386" height="66" rx="10" fill="#07111C" stroke="#395B60"/>
-      <text x="18" y="26" font-size="13" fill="#6CF4D1">&gt;&gt;&gt; john.create()</text>
-      <text x="18" y="47" font-size="12" fill="#A7B8C9">"Small ideas. Playable worlds."</text>
-      <rect x="356" y="37" width="8" height="13" fill="#6CF4D1"/>
-    </g>
+    <!-- Right game world HUD -->
+    <g>
+      <rect x="768" y="48" width="448" height="402" rx="16" fill="#0B192A" stroke="#32526B"/>
+      <path d="M768 92H1216" stroke="#29445A"/>
+      <circle cx="790" cy="70" r="5" fill="#F38B8B"/>
+      <circle cx="808" cy="70" r="5" fill="#F5C777"/>
+      <circle cx="826" cy="70" r="5" fill="#6ED7B3"/>
+      <text x="845" y="75" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12" fill="#A9C1D2">john / playable-world.scene</text>
+      <rect x="1120" y="60" width="80" height="21" rx="10" fill="#12332E"/>
+      <text x="1160" y="74.5" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" letter-spacing="1" fill="#6FF7D0">60 FPS</text>
 
-    <path d="M64 405H1216" stroke="#2A3C50"/>
-    <g font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.4">
-      <text x="64" y="435" fill="#BCD0DE">PHICHIT, THAILAND</text>
-      <text x="484" y="435" fill="#8AA3B7">PY · LUAU · JS · HTML · CSS</text>
-      <text x="1042" y="435" fill="#7FF2D0">KEEP BUILDING_</text>
+      <g clip-path="url(#viewportClip)">
+        <rect x="784" y="104" width="420" height="272" fill="url(#sceneBg)"/>
+        <rect x="784" y="104" width="420" height="272" fill="url(#dots)"/>
+        <circle cx="994" cy="236" r="140" stroke="#6FF7D6" stroke-opacity="0.08"/>
+        <circle cx="994" cy="236" r="108" stroke="#6FF7D6" stroke-opacity="0.1" stroke-dasharray="4 8">
+          <animateTransform attributeName="transform" type="rotate" from="0 994 236" to="360 994 236" dur="40s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Platform shadow -->
+        <ellipse cx="994" cy="356" rx="120" ry="16" fill="#000A14" opacity="0.45"/>
+
+        <!-- Platform -->
+        <path d="M854 238L994 318V350L854 270Z" fill="#154B52"/>
+        <path d="M1134 238L994 318V350L1134 270Z" fill="#0E353F"/>
+        <polygon points="994,158 1134,238 994,318 854,238" fill="url(#platTop)"/>
+        <path d="M966.0 174.0L1106.0 254.0 M1022.0 174.0L882.0 254.0 M938.0 190.0L1078.0 270.0 M1050.0 190.0L910.0 270.0 M910.0 206.0L1050.0 286.0 M1078.0 206.0L938.0 286.0 M882.0 222.0L1022.0 302.0 M1106.0 222.0L966.0 302.0" stroke="#C4FFF0" stroke-opacity="0.18" stroke-width="1"/>
+        <polygon points="994,158 1134,238 994,318 854,238" stroke="#95FFE4" stroke-width="2"/>
+        <path d="M854 270L994 350L1134 270" stroke="#4BF0C4" stroke-opacity="0.55" stroke-width="1.5"/>
+
+        <!-- Portal -->
+        <g filter="url(#smallGlow)">
+          <ellipse cx="928" cy="240" rx="32" ry="12" fill="#A89CFF" fill-opacity="0.25" stroke="#A89CFF" stroke-width="1.5"/>
+          <path d="M902 240V205C902 181 954 181 954 205V240" stroke="#B5A8FF" stroke-width="5" fill="#A89CFF" fill-opacity="0.12">
+            <animate attributeName="fill-opacity" values="0.1;0.32;0.1" dur="3s" repeatCount="indefinite"/>
+          </path>
+          <path d="M910 238V206C910 190 946 190 946 206V238" stroke="#E2DCFF" stroke-width="1.8" fill="none" stroke-dasharray="6 5">
+            <animate attributeName="stroke-dashoffset" from="22" to="0" dur="2s" repeatCount="indefinite"/>
+          </path>
+        </g>
+
+        <!-- Character shadow -->
+        <ellipse cx="1012" cy="254" rx="25" ry="8" fill="#06202A" opacity="0.4">
+          <animate attributeName="opacity" values="0.4;0.2;0.4" dur="2.4s" repeatCount="indefinite"/>
+        </ellipse>
+
+        <!-- Character -->
+        <g filter="url(#smallGlow)">
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="2.4s" repeatCount="indefinite"/>
+          <polygon points="1012,190 1034,202 1012,214 990,202" fill="#ECFFF8"/>
+          <polygon points="990,202 1012,214 1012,248 990,236" fill="#8CE0CA"/>
+          <polygon points="1012,214 1034,202 1034,236 1012,248" fill="#4AA990"/>
+          <rect x="994" y="215" width="4" height="7" rx="1" fill="#0B2430"/>
+          <rect x="1002" y="220" width="4" height="7" rx="1" fill="#0B2430"/>
+          <rect x="1020" y="219" width="4" height="7" rx="1" fill="#0B2430"/>
+        </g>
+
+        <!-- Floating crystals -->
+        <g filter="url(#smallGlow)">
+          <g>
+            <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3.1s" repeatCount="indefinite"/>
+            <polygon points="1068,172 1078,186 1068,200 1058,186" fill="#FFD166" stroke="#FFF0C2" stroke-width="1.2"/>
+            <path d="M1068 172V200M1058 186H1078" stroke="#9B6A1A" stroke-opacity="0.4"/>
+          </g>
+          <g>
+            <animateTransform attributeName="transform" type="translate" values="0 -4;0 5;0 -4" dur="2.7s" repeatCount="indefinite"/>
+            <polygon points="968,130 976,141 968,152 960,141" fill="#5CC8FF" stroke="#D2F0FF" stroke-width="1.2"/>
+          </g>
+        </g>
+
+        <path d="M876 172V184M870 178H882" stroke="#6FF7D6" stroke-width="2" stroke-linecap="round" opacity="0.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="-0.4s" repeatCount="indefinite"/></path><path d="M1112 190V202M1106 196H1118" stroke="#A89CFF" stroke-width="2" stroke-linecap="round" opacity="0.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/></path><path d="M1088 152V164M1082 158H1094" stroke="#FFD166" stroke-width="2" stroke-linecap="round" opacity="0.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="-2.0s" repeatCount="indefinite"/></path><path d="M906 286V298M900 292H912" stroke="#5CC8FF" stroke-width="2" stroke-linecap="round" opacity="0.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="-0.8s" repeatCount="indefinite"/></path><path d="M1102 284V296M1096 290H1108" stroke="#6FF7D6" stroke-width="2" stroke-linecap="round" opacity="0.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="-1.6s" repeatCount="indefinite"/></path><path d="M962 130V142M956 136H968" stroke="#5CC8FF" stroke-width="2" stroke-linecap="round" opacity="0.4"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="-2.4s" repeatCount="indefinite"/></path>
+
+        <!-- HUD tags -->
+        <rect x="796" y="344" width="162" height="22" rx="6" fill="#081421" fill-opacity="0.85"/>
+        <text x="806" y="359" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#7AF7D7">ZONE 01 · PHICHIT</text>
+        <text x="1190" y="359" text-anchor="end" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#B8D0DF">BUILD v2.0</text>
+      </g>
+
+      <!-- HUD bottom -->
+      <text x="794" y="412" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#97B3C8">HP</text>
+      <path d="M803 419L798 414L796 410V405H801L803 408L805 405H810V410L808 414Z" fill="#FF6B8B" stroke="none" stroke-width="1.5" transform="translate(0 -1)"/><path d="M827 419L822 414L820 410V405H825L827 408L829 405H834V410L832 414Z" fill="#FF6B8B" stroke="none" stroke-width="1.5" transform="translate(0 -1)"/><path d="M851 419L846 414L844 410V405H849L851 408L853 405H858V410L856 414Z" fill="#FF6B8B" stroke="none" stroke-width="1.5" transform="translate(0 -1)"/><path d="M875 419L870 414L868 410V405H873L875 408L877 405H882V410L880 414Z" fill="#FF6B8B" stroke="none" stroke-width="1.5" transform="translate(0 -1)"/><path d="M899 419L894 414L892 410V405H897L899 408L901 405H906V410L904 414Z" fill="#1A3348" stroke="#FF6B8B" stroke-width="1.5" transform="translate(0 -1)"/>
+      <text x="934" y="411" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1" fill="#97B3C8">XP</text>
+      <rect x="960" y="403" width="188" height="10" rx="5" fill="#18324A"/>
+      <rect x="960" y="403" height="10" rx="5" fill="url(#xpBar)" width="40">
+        <animate attributeName="width" values="40;170;170;40" keyTimes="0;0.7;0.85;1" dur="5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="1168" y="413" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#6FF7D0">IDEA → CODE → PLAY</text>
+      <text x="794" y="436" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="0.8" fill="#8AA6BA">MISSION: LEARN NEW THINGS. SHIP COOL PROJECTS.</text>
     </g>
   </g>
 </svg>

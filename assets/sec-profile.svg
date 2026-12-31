@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" fill="none" role="img" aria-label="PLAYER PROFILE">
+  <defs>
+    <linearGradient id="rule" x1="622" y1="31" x2="1160" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5FF5C8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5FF5C8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="11.5" width="59" height="39" rx="9" fill="#11332E" stroke="#2D7A67"/>
+  <text x="30" y="37" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="17" font-weight="800" fill="#6FF7D0">01</text>
+  <text x="80" y="38" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="0.6" fill="#F2FBFF">PLAYER PROFILE</text>
+  <text x="357" y="37" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" fill="#97B3C8">// who is behind the keyboard</text>
+  <line x1="622" y1="31" x2="1160" y2="31" stroke="url(#rule)" stroke-width="1.5"/><rect x="1164" y="27" width="8" height="8" rx="2" fill="#5FF5C8"/>
+</svg>

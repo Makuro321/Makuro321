@@ -1,76 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">John's developer loadout</title>
-  <desc id="desc">Six dark cards: Python, Luau, JavaScript, HTML, CSS, and game development. Mint, blue, yellow, orange, and lavender accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="374" viewBox="0 0 1200 374" fill="none" role="img" aria-label="John's developer loadout: Python, Luau, JavaScript, HTML, CSS and game development tools.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="354" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#101D2D"/>
-      <stop offset="1" stop-color="#080F1B"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="374" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C192B"/>
+      <stop offset="1" stop-color="#08111E"/>
     </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" stroke="#7AA2BF" stroke-opacity="0.045"/>
+    </pattern>
   </defs>
-  <rect x="0.5" y="0.5" width="899" height="353" rx="18" fill="url(#bg)" stroke="#2B4052"/>
-  <g font-family="Consolas, 'Liberation Mono', monospace">
-    <text x="28" y="36" font-size="13" letter-spacing="2.4" fill="#91ABBF">DEVELOPER LOADOUT</text>
-    <text x="714" y="36" font-size="12" letter-spacing="1.4" fill="#69E9C7">05 LANGUAGES</text>
+  <rect x="1" y="1" width="1198" height="372" rx="18" fill="url(#bg)" stroke="#2B465D"/>
+  <rect x="1" y="1" width="1198" height="372" rx="18" fill="url(#grid)"/>
+  <g font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="2">
+    <rect x="28" y="22" width="7" height="7" rx="2" fill="#5FF5C8"/>
+    <text x="44" y="30" fill="#5FF5C8" font-weight="700">LANGUAGE LOADOUT</text>
+    <text x="1172" y="30" text-anchor="end" fill="#97B3C8" letter-spacing="1.4">05 CORE LANGUAGES · READY TO SHIP</text>
   </g>
-
-  <g transform="translate(24 58)">
-    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
-    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#FFD471"/>
-    <rect x="18" y="18" width="48" height="48" rx="10" fill="#302D24"/>
-    <text x="27" y="51" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="25" fill="#FFD471">Py</text>
-    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">Python</text>
-    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">SCRIPTS / LOGIC / IDEAS</text>
-    <path d="M235 24L246 35L235 46M219 24L208 35L219 46" stroke="#FFD471" stroke-opacity="0.5" stroke-width="1.5"/>
+  
+  <g>
+    <rect x="28" y="54" width="216" height="238" rx="14" fill="#101F31" stroke="#2B465D"/>
+    <rect x="48" y="54" width="56" height="3" rx="1.5" fill="#FFD166"/>
+    <rect x="46" y="72" width="56" height="56" rx="12" fill="#2D2B23" stroke="#FFD166" stroke-opacity="0.35"/>
+    <g transform="translate(46 72)"><g transform="translate(9 9)">
+      <path d="M19 3H13C10.5 3 9 4.4 9 6.5V11H19.5C21.5 11 23 12.5 23 14.5V20C23 21.5 21.5 23 19.5 23H14V26.5" stroke="none"/>
+      <path d="M13 3.5C10.7 3.5 9 5 9 7.2V12H19.5C22 12 24 14 24 16.5V19C24 21.3 22.3 23 19.8 23H17.5" fill="#FFD166"/>
+      <path d="M24.5 15V11.5C24.5 9.3 22.8 8 20.5 8H14.5C12.5 8 11 9.5 11 11.5V13.5H6.5C4.5 13.5 3 15 3 17.5V21C3 23 4.5 24.5 6.5 24.5H9V20.5C9 18.2 10.8 16.5 13 16.5H19.5" fill="#5CC8FF"/>
+      <rect x="9" y="11.8" width="15" height="4" fill="#FFD166" opacity="0.95"/>
+      <circle cx="15.5" cy="7" r="1.6" fill="#0C192B"/>
+      <circle cx="9.5" cy="20.5" r="1.6" fill="#0C192B"/>
+    </g></g>
+    <text x="114" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F2FBFF">Python</text>
+    <text x="114" y="121" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FFD166">SCRIPTING</text>
+    <line x1="46" y1="146" x2="226" y2="146" stroke="#233B50"/>
+    <text x="46" y="178" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#97B3C8">WHAT I USE IT FOR</text>
+    <text x="46" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCECF6">Scripts, bots &amp; automation</text>
+    <text x="46" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A9C2D3">Logic and problem solving</text>
+    <rect x="48" y="269" width="16" height="7" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.00s" repeatCount="indefinite"/></rect><rect x="71" y="264" width="16" height="12" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.22s" repeatCount="indefinite"/></rect><rect x="94" y="259" width="16" height="17" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.44s" repeatCount="indefinite"/></rect><rect x="117" y="266" width="16" height="10" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.66s" repeatCount="indefinite"/></rect><rect x="140" y="261" width="16" height="15" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.88s" repeatCount="indefinite"/></rect><rect x="163" y="268" width="16" height="8" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.10s" repeatCount="indefinite"/></rect><rect x="186" y="263" width="16" height="13" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.32s" repeatCount="indefinite"/></rect><rect x="209" y="258" width="16" height="18" rx="2" fill="#FFD166" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.54s" repeatCount="indefinite"/></rect>
   </g>
-
-  <g transform="translate(312 58)">
-    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
-    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#8BB7FF"/>
-    <rect x="18" y="18" width="48" height="48" rx="10" fill="#1C3150"/>
-    <text x="28" y="51" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="24" fill="#8BB7FF">Lu</text>
-    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">Luau</text>
-    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">GAMEPLAY / INTERACTION</text>
-    <circle cx="239" cy="34" r="9" stroke="#8BB7FF" stroke-opacity="0.5" stroke-width="1.5"/>
-    <circle cx="251" cy="23" r="3" fill="#8BB7FF" fill-opacity="0.5"/>
+  <g>
+    <rect x="260" y="54" width="216" height="238" rx="14" fill="#101F31" stroke="#2B465D"/>
+    <rect x="280" y="54" width="56" height="3" rx="1.5" fill="#6ED8FF"/>
+    <rect x="278" y="72" width="56" height="56" rx="12" fill="#142D45" stroke="#6ED8FF" stroke-opacity="0.35"/>
+    <g transform="translate(278 72)"><g transform="translate(10 9)">
+      <path d="M20 3L35 12V30L20 39L5 30V12Z" fill="#142E4A" stroke="#6ED8FF" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M20 9L29 14.5V27.5L20 33L11 27.5V14.5Z" fill="#6ED8FF" fill-opacity="0.2" stroke="#6ED8FF" stroke-opacity="0.6"/>
+      <text x="20" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="900" fill="#D9F6FF">Lu</text>
+    </g></g>
+    <text x="346" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F2FBFF">Luau</text>
+    <text x="346" y="121" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#6ED8FF">GAMEPLAY</text>
+    <line x1="278" y1="146" x2="458" y2="146" stroke="#233B50"/>
+    <text x="278" y="178" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#97B3C8">WHAT I USE IT FOR</text>
+    <text x="278" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCECF6">Roblox scripting</text>
+    <text x="278" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A9C2D3">Gameplay &amp; game systems</text>
+    <rect x="280" y="266" width="16" height="10" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.15s" repeatCount="indefinite"/></rect><rect x="303" y="261" width="16" height="15" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.37s" repeatCount="indefinite"/></rect><rect x="326" y="268" width="16" height="8" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.59s" repeatCount="indefinite"/></rect><rect x="349" y="263" width="16" height="13" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.81s" repeatCount="indefinite"/></rect><rect x="372" y="258" width="16" height="18" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.03s" repeatCount="indefinite"/></rect><rect x="395" y="265" width="16" height="11" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.25s" repeatCount="indefinite"/></rect><rect x="418" y="260" width="16" height="16" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.47s" repeatCount="indefinite"/></rect><rect x="441" y="267" width="16" height="9" rx="2" fill="#6ED8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.69s" repeatCount="indefinite"/></rect>
   </g>
-
-  <g transform="translate(600 58)">
-    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
-    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#F5DB70"/>
-    <rect x="18" y="18" width="48" height="48" rx="10" fill="#312E23"/>
-    <text x="28" y="51" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="24" fill="#F5DB70">JS</text>
-    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="20" font-weight="700" fill="#F2F6FC">JavaScript</text>
-    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">WEB / BEHAVIOR / EVENTS</text>
+  <g>
+    <rect x="492" y="54" width="216" height="238" rx="14" fill="#101F31" stroke="#2B465D"/>
+    <rect x="512" y="54" width="56" height="3" rx="1.5" fill="#F7DF1E"/>
+    <rect x="510" y="72" width="56" height="56" rx="12" fill="#2D2C20" stroke="#F7DF1E" stroke-opacity="0.35"/>
+    <g transform="translate(510 72)"><g transform="translate(9 10)">
+      <rect x="2" y="2" width="36" height="36" rx="8" fill="#F7DF1E"/>
+      <text x="20" y="29" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="900" fill="#0D1824">JS</text>
+    </g></g>
+    <text x="578" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" fill="#F2FBFF">JavaScript</text>
+    <text x="578" y="121" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#F7DF1E">INTERACTION</text>
+    <line x1="510" y1="146" x2="690" y2="146" stroke="#233B50"/>
+    <text x="510" y="178" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#97B3C8">WHAT I USE IT FOR</text>
+    <text x="510" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCECF6">Dynamic web behavior</text>
+    <text x="510" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A9C2D3">Events, DOM &amp; game logic</text>
+    <rect x="512" y="263" width="16" height="13" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.30s" repeatCount="indefinite"/></rect><rect x="535" y="258" width="16" height="18" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.52s" repeatCount="indefinite"/></rect><rect x="558" y="265" width="16" height="11" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.74s" repeatCount="indefinite"/></rect><rect x="581" y="260" width="16" height="16" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.96s" repeatCount="indefinite"/></rect><rect x="604" y="267" width="16" height="9" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.18s" repeatCount="indefinite"/></rect><rect x="627" y="262" width="16" height="14" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.40s" repeatCount="indefinite"/></rect><rect x="650" y="269" width="16" height="7" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.62s" repeatCount="indefinite"/></rect><rect x="673" y="264" width="16" height="12" rx="2" fill="#F7DF1E" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.84s" repeatCount="indefinite"/></rect>
   </g>
-
-  <g transform="translate(24 196)">
-    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
-    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#FFA77F"/>
-    <rect x="18" y="18" width="48" height="48" rx="10" fill="#352925"/>
-    <text x="23" y="49" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="21" fill="#FFA77F">&lt;/&gt;</text>
-    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">HTML</text>
-    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">STRUCTURE / SEMANTICS</text>
-    <path d="M231 24H251M231 34H245M231 44H251" stroke="#FFA77F" stroke-opacity="0.5" stroke-width="1.5"/>
+  <g>
+    <rect x="724" y="54" width="216" height="238" rx="14" fill="#101F31" stroke="#2B465D"/>
+    <rect x="744" y="54" width="56" height="3" rx="1.5" fill="#FF7A59"/>
+    <rect x="742" y="72" width="56" height="56" rx="12" fill="#322624" stroke="#FF7A59" stroke-opacity="0.35"/>
+    <g transform="translate(742 72)"><g transform="translate(10 8)">
+      <path d="M4 3H36L33 32L20 37L7 32Z" fill="#FF7A59"/>
+      <path d="M12 12H28L27.4 18H16.8L16.3 23H26.8L26 30L20 32L14 30L13.6 26" stroke="#0E1B2B" stroke-width="2.8" stroke-linecap="square" fill="none"/>
+    </g></g>
+    <text x="810" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F2FBFF">HTML</text>
+    <text x="810" y="121" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#FF7A59">STRUCTURE</text>
+    <line x1="742" y1="146" x2="922" y2="146" stroke="#233B50"/>
+    <text x="742" y="178" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#97B3C8">WHAT I USE IT FOR</text>
+    <text x="742" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCECF6">Semantic page structure</text>
+    <text x="742" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A9C2D3">Layouts &amp; web foundations</text>
+    <rect x="744" y="260" width="16" height="16" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.45s" repeatCount="indefinite"/></rect><rect x="767" y="267" width="16" height="9" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.67s" repeatCount="indefinite"/></rect><rect x="790" y="262" width="16" height="14" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.89s" repeatCount="indefinite"/></rect><rect x="813" y="269" width="16" height="7" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.11s" repeatCount="indefinite"/></rect><rect x="836" y="264" width="16" height="12" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.33s" repeatCount="indefinite"/></rect><rect x="859" y="259" width="16" height="17" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.55s" repeatCount="indefinite"/></rect><rect x="882" y="266" width="16" height="10" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.77s" repeatCount="indefinite"/></rect><rect x="905" y="261" width="16" height="15" rx="2" fill="#FF7A59" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.99s" repeatCount="indefinite"/></rect>
   </g>
-
-  <g transform="translate(312 196)">
-    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
-    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#B4A4FF"/>
-    <rect x="18" y="18" width="48" height="48" rx="10" fill="#2A2943"/>
-    <text x="28" y="50" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="24" fill="#B4A4FF">#</text>
-    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">CSS</text>
-    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">STYLE / LAYOUT / VISUALS</text>
-    <rect x="232" y="25" width="17" height="17" rx="4" stroke="#B4A4FF" stroke-opacity="0.5" stroke-width="1.5"/>
+  <g>
+    <rect x="956" y="54" width="216" height="238" rx="14" fill="#101F31" stroke="#2B465D"/>
+    <rect x="976" y="54" width="56" height="3" rx="1.5" fill="#5CC8FF"/>
+    <rect x="974" y="72" width="56" height="56" rx="12" fill="#153047" stroke="#5CC8FF" stroke-opacity="0.35"/>
+    <g transform="translate(974 72)"><g transform="translate(10 8)">
+      <path d="M4 3H36L33 32L20 37L7 32Z" fill="#5CC8FF"/>
+      <path d="M12 12H28L27.4 18H16.8L16.3 23H26.8L26 30L20 32L14 30L13.6 26" stroke="#0E1B2B" stroke-width="2.8" stroke-linecap="square" fill="none"/>
+      <path d="M18 12L22 16" stroke="#E8FAFF" stroke-width="2" stroke-linecap="round"/>
+    </g></g>
+    <text x="1042" y="99" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="800" fill="#F2FBFF">CSS</text>
+    <text x="1042" y="121" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#5CC8FF">STYLING</text>
+    <line x1="974" y1="146" x2="1154" y2="146" stroke="#233B50"/>
+    <text x="974" y="178" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10.5" letter-spacing="1.4" fill="#97B3C8">WHAT I USE IT FOR</text>
+    <text x="974" y="206" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#DCECF6">Visual design &amp; layout</text>
+    <text x="974" y="228" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#A9C2D3">Polished, responsive UIs</text>
+    <rect x="976" y="269" width="16" height="7" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.60s" repeatCount="indefinite"/></rect><rect x="999" y="264" width="16" height="12" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-0.82s" repeatCount="indefinite"/></rect><rect x="1022" y="259" width="16" height="17" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.04s" repeatCount="indefinite"/></rect><rect x="1045" y="266" width="16" height="10" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.26s" repeatCount="indefinite"/></rect><rect x="1068" y="261" width="16" height="15" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.48s" repeatCount="indefinite"/></rect><rect x="1091" y="268" width="16" height="8" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.70s" repeatCount="indefinite"/></rect><rect x="1114" y="263" width="16" height="13" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-1.92s" repeatCount="indefinite"/></rect><rect x="1137" y="258" width="16" height="18" rx="2" fill="#5CC8FF" opacity="0.3"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="2.8s" begin="-2.14s" repeatCount="indefinite"/></rect>
   </g>
-
-  <g transform="translate(600 196)">
-    <rect width="276" height="126" rx="12" fill="#102B2B" stroke="#326457"/>
-    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#72F2CD"/>
-    <rect x="18" y="18" width="48" height="48" rx="10" fill="#1A4038"/>
-    <path d="M32 34H52L56 49C57 53 53 55 50 52L46 48H38L34 52C31 55 27 53 28 49Z" stroke="#72F2CD" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M34 39V45M31 42H37" stroke="#72F2CD" stroke-width="1.5"/>
-    <circle cx="49" cy="41" r="1.5" fill="#72F2CD"/>
-    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="22" font-weight="700" fill="#B0FFE6">Game dev</text>
-    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A4D3C8">WHERE IDEAS BECOME PLAY</text>
-  </g>
+  <rect x="28" y="308" width="1144" height="54" rx="11" fill="#0E1E30" stroke="#28445A"/>
+  <text x="48" y="341" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#97B3C8">DEV ENV</text>
+  <g transform="translate(156 315)">
+      <rect width="222" height="40" rx="10" fill="#0B1A2B" stroke="#264359"/>
+      <g transform="translate(14 7) rotate(-10 12 12)"><rect x="2" y="2" width="20" height="20" rx="3" stroke="#FF5B6E" stroke-width="2.4" fill="#FF5B6E" fill-opacity="0.12"/><rect x="8.5" y="8.5" width="5" height="5" fill="#FF5B6E"/></g>
+      <text x="46" y="25" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCECF6">Roblox Studio</text>
+    </g><g transform="translate(404 315)">
+      <rect width="222" height="40" rx="10" fill="#0B1A2B" stroke="#264359"/>
+      <g transform="translate(14 7)"><circle cx="7" cy="6" r="3" fill="#F05033"/><circle cx="7" cy="20" r="3" fill="#F05033"/><circle cx="19" cy="11" r="3" fill="#F05033"/><path d="M7 9V17M7 12C7 15 19 13 19 14" stroke="#F05033" stroke-width="2.2" fill="none"/></g>
+      <text x="46" y="25" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCECF6">Git &amp; GitHub</text>
+    </g><g transform="translate(652 315)">
+      <rect width="222" height="40" rx="10" fill="#0B1A2B" stroke="#264359"/>
+      <g transform="translate(14 7)"><path d="M19 4L9 11L5 8L3 9.5L7.5 13L3 16.5L5 18L9 15L19 22L23 20V6Z" fill="#2EA2F8"/></g>
+      <text x="46" y="25" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCECF6">VS Code</text>
+    </g><g transform="translate(900 315)">
+      <rect width="222" height="40" rx="10" fill="#0B1A2B" stroke="#264359"/>
+      <g transform="translate(14 7)"><rect x="2" y="4" width="22" height="18" rx="3" stroke="#5FF5C8" stroke-width="2" fill="#5FF5C8" fill-opacity="0.1"/><path d="M7 9L11 13L7 17M13 17H18" stroke="#5FF5C8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text x="46" y="25" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#DCECF6">Terminal</text>
+    </g>
 </svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="44" viewBox="0 0 134 44" fill="none" role="img" aria-label="Luau">
+  <rect x="1" y="1" width="132" height="42" rx="10" fill="#0E1D2E" stroke="#6ED8FF" stroke-opacity="0.55"/>
+  <rect x="1" y="12" width="3" height="20" rx="1.5" fill="#6ED8FF"/>
+  <g transform="translate(9 5) scale(0.63)"><g transform="translate(10 9)">
+      <path d="M20 3L35 12V30L20 39L5 30V12Z" fill="#142E4A" stroke="#6ED8FF" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M20 9L29 14.5V27.5L20 33L11 27.5V14.5Z" fill="#6ED8FF" fill-opacity="0.2" stroke="#6ED8FF" stroke-opacity="0.6"/>
+      <text x="20" y="27" text-anchor="middle" font-family="Consolas, monospace" font-size="18" font-weight="900" fill="#D9F6FF">Lu</text>
+    </g></g>
+  <text x="47" y="28" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#F2FBFF">Luau</text>
+</svg>

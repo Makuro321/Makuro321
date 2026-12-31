@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="44" viewBox="0 0 156 44" fill="none" role="img" aria-label="JavaScript">
+  <rect x="1" y="1" width="154" height="42" rx="10" fill="#0E1D2E" stroke="#F7DF1E" stroke-opacity="0.55"/>
+  <rect x="1" y="12" width="3" height="20" rx="1.5" fill="#F7DF1E"/>
+  <g transform="translate(9 5) scale(0.63)"><rect x="4" y="5" width="24" height="24" rx="5" fill="#F7DF1E"/><text x="16" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="900" fill="#0D1824">JS</text></g>
+  <text x="47" y="28" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#F2FBFF">JavaScript</text>
+</svg>

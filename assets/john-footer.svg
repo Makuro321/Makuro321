@@ -1,34 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="232" viewBox="0 0 1280 232" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Small ideas. Playable worlds.</title>
-  <desc id="desc">A dark mint-accented closing banner for John, a student developer and game creator from Phichit, Thailand. Keep learning. Keep building.</desc>
+  <desc id="desc">John — keep learning, keep building, from Phichit, Thailand.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="232" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#122637"/>
-      <stop offset="0.65" stop-color="#0A1422"/>
-      <stop offset="1" stop-color="#12282B"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E2034"/>
+      <stop offset="0.6" stop-color="#08131F"/>
+      <stop offset="1" stop-color="#0F2B31"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#70DDBD" stroke-opacity="0.06"/>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8EC4DC" fill-opacity="0.12"/>
     </pattern>
-    <clipPath id="clip"><rect width="1280" height="232" rx="18"/></clipPath>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1280" height="232" rx="18"/></clipPath>
   </defs>
-  <g clip-path="url(#clip)">
-    <rect width="1280" height="232" fill="url(#background)"/>
-    <rect width="1280" height="232" fill="url(#grid)"/>
-    <path d="M939 -10L816 250M978 -10L855 250" stroke="#71F1CE" stroke-opacity="0.09"/>
-    <rect x="0.5" y="0.5" width="1279" height="231" rx="17.5" stroke="#304B54"/>
-    <rect x="48" y="41" width="30" height="3" rx="1.5" fill="#6CF4D0"/>
-    <text x="92" y="47" font-family="Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2.6" fill="#9BB4C7">THE NEXT BUILD STARTS WITH AN IDEA.</text>
-    <text x="48" y="112" font-family="Impact, 'Arial Black', sans-serif" font-size="50" letter-spacing="1.2" fill="#F0FFF9">SMALL IDEAS.</text>
-    <text x="48" y="171" font-family="Impact, 'Arial Black', sans-serif" font-size="50" letter-spacing="1.2" fill="#73F1CE">PLAYABLE WORLDS.</text>
-    <g transform="translate(875 58)">
-      <rect width="352" height="112" rx="12" fill="#0D1E28" stroke="#335A59"/>
-      <text x="24" y="35" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#C0D7E1">KEEP LEARNING.</text>
-      <text x="24" y="61" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#77F1CE">KEEP BUILDING.</text>
-      <path d="M24 77H328" stroke="#2A4650"/>
-      <text x="24" y="97" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1" fill="#9AB3C1">JOHN / PHICHIT, THAILAND</text>
-      <path d="M301 26L312 37L301 48M279 26L268 37L279 48" stroke="#72F2CE" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="232" fill="url(#bg)"/>
+    <rect width="1280" height="232" fill="url(#dots)"/>
+    <path id="wave" d="M-20 40C160 6 280 72 460 36C640 0 760 68 940 34C1080 8 1180 22 1300 12" stroke="#5FF5C8" stroke-opacity="0.35" stroke-width="2" fill="none"/>
+    <circle r="4.5" fill="#8BFFE0" filter="url(#glow)">
+      <animateMotion dur="7s" repeatCount="indefinite"><mpath href="#wave"/></animateMotion>
+    </circle>
+    <rect x="0.5" y="0.5" width="1279" height="231" rx="17.5" stroke="#2D4A58"/>
+
+    <rect x="48" y="50" width="32" height="4" rx="2" fill="#6FF7D0"/>
+    <text x="92" y="57" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="2.4" fill="#A5C0D1">EVERY GREAT GAME STARTED AS AN IDEA.</text>
+    <text x="46" y="122" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="1" fill="#F2FFF9">SMALL IDEAS.</text>
+    <text x="46" y="178" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="900" letter-spacing="1" fill="#6FF7D0">PLAYABLE WORLDS.</text>
+
+    <g transform="translate(884 60)">
+      <rect width="348" height="122" rx="13" fill="#0C1D2B" stroke="#31565A"/>
+      <text x="24" y="33" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.8" fill="#97B3C8">NEXT BUILD // IN PROGRESS</text>
+      <rect x="24" y="47" width="300" height="9" rx="4.5" fill="#163143"/>
+      <rect x="24" y="47" height="9" rx="4.5" fill="#6FF7D0" width="40">
+        <animate attributeName="width" values="24;300;300" keyTimes="0;0.78;1" dur="4.2s" repeatCount="indefinite"/>
+      </rect>
+      <text x="24" y="83" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" fill="#B5FCE6">KEEP LEARNING. KEEP BUILDING.</text>
+      <text x="24" y="106" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="1" fill="#8AA6BA">JOHN / PHICHIT, THAILAND</text>
     </g>
-    <text x="49" y="205" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="2" fill="#91AABF">CODE. CREATE. PLAY. REPEAT.</text>
+
+    <text x="49" y="207" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="2" fill="#97B3C8">CODE. CREATE. PLAY. REPEAT.</text>
   </g>
 </svg>
