@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">John — Code. Create. Play.</title>
+  <desc id="desc">A midnight-blue developer banner with mint typography, a game-world illustration, and a terminal. John is a high school student and game creator from Phichit, Thailand.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111D30"/>
+      <stop offset="0.56" stop-color="#080F1D"/>
+      <stop offset="1" stop-color="#132536"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="76" y1="110" x2="540" y2="312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FFF9"/>
+      <stop offset="1" stop-color="#63F3CB"/>
+    </linearGradient>
+    <linearGradient id="top" x1="900" y1="170" x2="1130" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67F6D0"/>
+      <stop offset="1" stop-color="#239C8B"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#8AB3C7" stroke-opacity="0.065"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1280" height="460" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="460" fill="url(#background)"/>
+    <rect width="1280" height="460" fill="url(#grid)"/>
+    <path d="M724 -60L543 490M766 -60L585 490" stroke="#6CF5D1" stroke-opacity="0.08"/>
+    <circle cx="1161" cy="116" r="225" stroke="#61EAC6" stroke-opacity="0.07"/>
+    <circle cx="1161" cy="116" r="180" stroke="#61EAC6" stroke-opacity="0.06"/>
+    <rect x="1" y="1" width="1278" height="458" rx="23" stroke="#2D4054"/>
+    <path d="M1 85V25C1 11.7 11.7 1 25 1H110" stroke="#6EF5D1" stroke-width="2"/>
+    <path d="M1170 459H1255C1268.3 459 1279 448.3 1279 435V375" stroke="#6EF5D1" stroke-width="2"/>
+
+    <g font-family="Consolas, 'Liberation Mono', monospace">
+      <rect x="64" y="49" width="177" height="32" rx="16" fill="#102E2B" stroke="#285449"/>
+      <circle cx="82" cy="65" r="4" fill="#6EF5D1"/>
+      <text x="96" y="70" font-size="13" letter-spacing="1.6" fill="#9CF9DB">PLAYER / JOHN</text>
+      <text x="64" y="117" font-size="15" letter-spacing="3" fill="#8BA4B8">STUDENT DEV. GAME CREATOR.</text>
+    </g>
+
+    <text x="55" y="259" font-family="Impact, 'Arial Black', sans-serif" font-size="155" letter-spacing="5" fill="url(#accent)">JOHN</text>
+    <text x="64" y="311" font-family="Consolas, 'Liberation Mono', monospace" font-size="27" font-weight="700" letter-spacing="4" fill="#F5FAFF">CODE. CREATE. PLAY.</text>
+    <text x="64" y="345" font-family="Verdana, sans-serif" font-size="17" fill="#93A9BD">Turning ideas into something you can play.</text>
+
+    <g transform="translate(762 54)">
+      <rect x="8" y="12" width="448" height="294" rx="15" fill="#000A13" fill-opacity="0.35"/>
+      <rect width="448" height="294" rx="15" fill="#0D1929" stroke="#32475A"/>
+      <path d="M0 41H448" stroke="#2C3B4D"/>
+      <circle cx="22" cy="21" r="5" fill="#F38B8B"/>
+      <circle cx="40" cy="21" r="5" fill="#F5C777"/>
+      <circle cx="58" cy="21" r="5" fill="#6ED7B3"/>
+      <text x="83" y="26" font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.2" fill="#98ABBF">world.preview</text>
+      <rect x="359" y="12" width="67" height="19" rx="4" fill="#153930"/>
+      <text x="371" y="25" font-family="Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.2" fill="#89F0C9">CREATE</text>
+      <path d="M38 243L224 150L410 243M62 255L248 162M87 268L273 175M112 281L298 187M136 293L322 199M385 255L199 162M360 268L174 175M335 281L149 187M311 293L125 199" stroke="#4F7791" stroke-opacity="0.15"/>
+
+      <path d="M88 207L227 137L366 207L227 277Z" fill="#000B16"/>
+      <path d="M94 181L227 114L360 181L227 248Z" fill="url(#top)"/>
+      <path d="M94 181L227 248V267L94 200Z" fill="#194F56"/>
+      <path d="M227 248L360 181V200L227 267Z" fill="#103941"/>
+      <path d="M94 181L227 248L360 181" stroke="#85FFE0" stroke-width="2"/>
+      <path d="M128 164L261 230M161 147L294 214M194 131L327 197M127 198L261 131M161 215L294 148M194 231L327 164" stroke="#B7FFE3" stroke-opacity="0.2"/>
+
+      <path d="M156 129L188 113L220 129L188 145Z" fill="#B5C3FF"/>
+      <path d="M156 129L188 145V193L156 177Z" fill="#626BBD"/>
+      <path d="M188 145L220 129V177L188 193Z" fill="#41478D"/>
+      <path d="M156 129L188 145L220 129" stroke="#D8DDFF"/>
+      <path d="M248 161L275 147L302 161L275 175Z" fill="#FFD789"/>
+      <path d="M248 161L275 175V203L248 189Z" fill="#D3944F"/>
+      <path d="M275 175L302 161V189L275 203Z" fill="#98643E"/>
+
+      <path d="M266 94L284 85L302 94L284 103Z" fill="#88FFE1"/>
+      <path d="M266 94L284 103V121L266 112Z" fill="#2B9D87"/>
+      <path d="M284 103L302 94V112L284 121Z" fill="#177365"/>
+      <path d="M284 129V141" stroke="#7FF1CD" stroke-dasharray="3 4"/>
+      <path d="M119 108H133M126 101V115" stroke="#96ACFF" stroke-width="2"/>
+      <path d="M349 110H359M354 105V115" stroke="#FFC977" stroke-width="2"/>
+      <circle cx="326" cy="75" r="2.5" fill="#7BF5D1"/>
+      <circle cx="110" cy="228" r="2.5" fill="#9FAFFF"/>
+      <text x="23" y="276" font-family="Consolas, 'Liberation Mono', monospace" font-size="11" fill="#829AAF">IDEA → CODE → PLAY</text>
+    </g>
+
+    <g transform="translate(802 324)" font-family="Consolas, 'Liberation Mono', monospace">
+      <rect width="386" height="66" rx="10" fill="#07111C" stroke="#395B60"/>
+      <text x="18" y="26" font-size="13" fill="#6CF4D1">&gt;&gt;&gt; john.create()</text>
+      <text x="18" y="47" font-size="12" fill="#A7B8C9">"Small ideas. Playable worlds."</text>
+      <rect x="356" y="37" width="8" height="13" fill="#6CF4D1"/>
+    </g>
+
+    <path d="M64 405H1216" stroke="#2A3C50"/>
+    <g font-family="Consolas, 'Liberation Mono', monospace" font-size="12" letter-spacing="1.4">
+      <text x="64" y="435" fill="#BCD0DE">PHICHIT, THAILAND</text>
+      <text x="484" y="435" fill="#8AA3B7">PY · LUAU · JS · HTML · CSS</text>
+      <text x="1042" y="435" fill="#7FF2D0">KEEP BUILDING_</text>
+    </g>
+  </g>
+</svg>

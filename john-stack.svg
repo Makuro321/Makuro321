@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">John's developer loadout</title>
+  <desc id="desc">Six dark cards: Python, Luau, JavaScript, HTML, CSS, and game development. Mint, blue, yellow, orange, and lavender accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="354" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101D2D"/>
+      <stop offset="1" stop-color="#080F1B"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="353" rx="18" fill="url(#bg)" stroke="#2B4052"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace">
+    <text x="28" y="36" font-size="13" letter-spacing="2.4" fill="#91ABBF">DEVELOPER LOADOUT</text>
+    <text x="714" y="36" font-size="12" letter-spacing="1.4" fill="#69E9C7">05 LANGUAGES</text>
+  </g>
+
+  <g transform="translate(24 58)">
+    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
+    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#FFD471"/>
+    <rect x="18" y="18" width="48" height="48" rx="10" fill="#302D24"/>
+    <text x="27" y="51" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="25" fill="#FFD471">Py</text>
+    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">Python</text>
+    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">SCRIPTS / LOGIC / IDEAS</text>
+    <path d="M235 24L246 35L235 46M219 24L208 35L219 46" stroke="#FFD471" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(312 58)">
+    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
+    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#8BB7FF"/>
+    <rect x="18" y="18" width="48" height="48" rx="10" fill="#1C3150"/>
+    <text x="28" y="51" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="24" fill="#8BB7FF">Lu</text>
+    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">Luau</text>
+    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">GAMEPLAY / INTERACTION</text>
+    <circle cx="239" cy="34" r="9" stroke="#8BB7FF" stroke-opacity="0.5" stroke-width="1.5"/>
+    <circle cx="251" cy="23" r="3" fill="#8BB7FF" fill-opacity="0.5"/>
+  </g>
+
+  <g transform="translate(600 58)">
+    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
+    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#F5DB70"/>
+    <rect x="18" y="18" width="48" height="48" rx="10" fill="#312E23"/>
+    <text x="28" y="51" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="24" fill="#F5DB70">JS</text>
+    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="20" font-weight="700" fill="#F2F6FC">JavaScript</text>
+    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">WEB / BEHAVIOR / EVENTS</text>
+  </g>
+
+  <g transform="translate(24 196)">
+    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
+    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#FFA77F"/>
+    <rect x="18" y="18" width="48" height="48" rx="10" fill="#352925"/>
+    <text x="23" y="49" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="21" fill="#FFA77F">&lt;/&gt;</text>
+    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">HTML</text>
+    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">STRUCTURE / SEMANTICS</text>
+    <path d="M231 24H251M231 34H245M231 44H251" stroke="#FFA77F" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(312 196)">
+    <rect width="276" height="126" rx="12" fill="#111F30" stroke="#2C4054"/>
+    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#B4A4FF"/>
+    <rect x="18" y="18" width="48" height="48" rx="10" fill="#2A2943"/>
+    <text x="28" y="50" font-family="Consolas, 'Liberation Mono', monospace" font-weight="700" font-size="24" fill="#B4A4FF">#</text>
+    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="24" font-weight="700" fill="#F2F6FC">CSS</text>
+    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A3B7CA">STYLE / LAYOUT / VISUALS</text>
+    <rect x="232" y="25" width="17" height="17" rx="4" stroke="#B4A4FF" stroke-opacity="0.5" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(600 196)">
+    <rect width="276" height="126" rx="12" fill="#102B2B" stroke="#326457"/>
+    <rect x="0" y="22" width="3" height="36" rx="1.5" fill="#72F2CD"/>
+    <rect x="18" y="18" width="48" height="48" rx="10" fill="#1A4038"/>
+    <path d="M32 34H52L56 49C57 53 53 55 50 52L46 48H38L34 52C31 55 27 53 28 49Z" stroke="#72F2CD" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M34 39V45M31 42H37" stroke="#72F2CD" stroke-width="1.5"/>
+    <circle cx="49" cy="41" r="1.5" fill="#72F2CD"/>
+    <text x="80" y="49" font-family="Verdana, sans-serif" font-size="22" font-weight="700" fill="#B0FFE6">Game dev</text>
+    <text x="19" y="95" font-family="Consolas, 'Liberation Mono', monospace" font-size="15" fill="#A4D3C8">WHERE IDEAS BECOME PLAY</text>
+  </g>
+</svg>
