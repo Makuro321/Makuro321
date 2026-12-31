@@ -40,13 +40,13 @@
   <g>
     <rect x="236" y="60" width="142" height="98" rx="10" fill="#101F31" stroke="#2B465D"/>
     <rect x="250" y="74" width="22" height="3" rx="1.5" fill="#5FF5C8"/>
-    <text x="250" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#F2FBFF">13</text>
+    <text x="250" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#F2FBFF">14</text>
     <text x="250" y="142" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="0.4" fill="#97B3C8">COMMITS · 1Y</text>
   </g>
   <g>
     <rect x="396" y="60" width="142" height="98" rx="10" fill="#101F31" stroke="#2B465D"/>
     <rect x="410" y="74" width="22" height="3" rx="1.5" fill="#5CC8FF"/>
-    <text x="410" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#F2FBFF">18</text>
+    <text x="410" y="118" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" font-weight="800" fill="#F2FBFF">19</text>
     <text x="410" y="142" font-family="Consolas, 'SFMono-Regular', 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="0.4" fill="#97B3C8">CONTRIBUTIONS</text>
   </g>
   <g>
